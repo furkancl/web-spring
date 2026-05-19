@@ -1,0 +1,13 @@
+# Local overrides (copy to application-local.properties and fill in)
+# Activate with:
+#   Windows PowerShell: $env:SPRING_PROFILES_ACTIVE="local" ; .\mvnw.cmd spring-boot:run
+#   CMD: set SPRING_PROFILES_ACTIVE=local && mvnw.cmd spring-boot:run
+#
+# NOTE: application-local.properties is gitignored.
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/airbnb
+spring.datasource.username=postgres
+spring.datasource.password=CHANGE_ME
+
+# Optional: If you use a non-default schema/dialect setup, you can also set:
+# spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
